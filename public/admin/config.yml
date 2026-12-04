@@ -1,0 +1,239 @@
+# Decap CMS configuration — https://decapcms.org/docs/configuration-options/
+# Production: Netlify Identity + Git Gateway. Locally: `npm run cms` + `npm run dev`, then open http://localhost:3000/admin/
+backend:
+  name: git-gateway
+  branch: main
+
+local_backend: true
+
+locale: de
+site_url: https://de.ecolutionflakes.com
+display_url: https://de.ecolutionflakes.com
+logo_url: /assets/images/logo+.jpg
+
+media_folder: public/uploads
+public_folder: /uploads
+
+collections:
+  # ---------------------------------------------------------------- News
+  - name: news
+    label: Neuigkeiten
+    label_singular: Nachricht
+    folder: content/news
+    create: true
+    slug: '{{slug}}'
+    sortable_fields:
+      fields: [date, title]
+      default: { field: date, direction: descending }
+    summary: '{{fields.date}} — {{title}}'
+    fields:
+      - { name: title, label: Titel, widget: string }
+      - { name: date, label: Datum, widget: datetime, format: YYYY-MM-DD, date_format: DD.MM.YYYY, time_format: false, picker_utc: true }
+      - { name: image, label: Vorschaubild, widget: image, required: false }
+      - { name: excerpt, label: 'Kurztext (Liste)', widget: text }
+      - { name: order, label: 'Reihenfolge bei gleichem Datum', widget: number, value_type: int, default: 0, required: false }
+      - { name: body, label: Text, widget: markdown }
+
+  # ---------------------------------------------------------------- Pages
+  - name: pages
+    label: Seiten
+    files:
+      - name: home
+        label: Startseite
+        file: content/pages/home.json
+        fields:
+          - { name: seoTitle, label: 'SEO Titel', widget: string }
+          - { name: seoDescription, label: 'SEO Beschreibung', widget: text }
+          - name: slides
+            label: 'Slider-Bilder'
+            widget: list
+            fields: [{ name: image, label: Bild, widget: image }]
+          - { name: title, label: 'Überschrift (H1)', widget: string }
+          - { name: introImage, label: 'Bild links', widget: image }
+          - { name: intro, label: Einleitungstext, widget: markdown }
+          - { name: quote, label: Zitat, widget: text }
+          - { name: stepsImage, label: 'Bild Produktionsschritte', widget: image }
+          - name: steps
+            label: Produktionsschritte
+            widget: list
+            summary: '{{fields.text}}'
+            fields: [{ name: text, label: Text, widget: string }]
+          - { name: industriesTitle, label: 'Überschrift Branchen', widget: string }
+          - name: industries
+            label: Branchen
+            widget: list
+            summary: '{{fields.title}}'
+            fields:
+              - { name: title, label: Titel, widget: string }
+              - { name: image, label: Bild, widget: image }
+              - { name: big, label: 'Große Kachel', widget: boolean, default: false }
+          - { name: deliveryTitle, label: 'Überschrift Lieferung', widget: string }
+          - { name: deliveryText, label: 'Text Lieferung', widget: text }
+          - { name: deliveryImage, label: 'Bild Weltkarte', widget: image }
+
+      - name: about
+        label: 'Über Ecolution'
+        file: content/pages/about.json
+        fields:
+          - { name: seoTitle, label: 'SEO Titel', widget: string }
+          - { name: seoDescription, label: 'SEO Beschreibung', widget: text }
+          - { name: title, label: 'Überschrift (H1)', widget: string }
+          - { name: body, label: Text, widget: markdown }
+          - { name: image, label: Bild, widget: image, required: false }
+          - { name: videoTitle, label: 'Video Überschrift', widget: string, required: false }
+          - { name: youtubeId, label: 'YouTube Video-ID', widget: string, required: false, hint: 'z.B. YDGQeRlepK4' }
+
+      - name: partners
+        label: 'Unsere Partner'
+        file: content/pages/partners.json
+        fields:
+          - { name: seoTitle, label: 'SEO Titel', widget: string }
+          - { name: seoDescription, label: 'SEO Beschreibung', widget: text }
+          - { name: title, label: 'Überschrift (H1)', widget: string }
+          - { name: quote, label: Zitat, widget: text }
+          - name: partners
+            label: Partner
+            widget: list
+            summary: '{{fields.name}} — {{fields.country}}'
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: country, label: Land, widget: string, required: false }
+              - { name: logo, label: Logo, widget: image }
+
+      - name: vacancy
+        label: 'Offene Stellen'
+        file: content/pages/vacancy.json
+        fields:
+          - { name: seoTitle, label: 'SEO Titel', widget: string }
+          - { name: seoDescription, label: 'SEO Beschreibung', widget: text }
+          - { name: title, label: 'Überschrift (H1)', widget: string }
+          - { name: body, label: Text, widget: markdown }
+
+      - name: catalog
+        label: 'Produktion (Kartoffelflocken)'
+        file: content/pages/catalog.json
+        fields:
+          - { name: seoTitle, label: 'SEO Titel', widget: string }
+          - { name: seoDescription, label: 'SEO Beschreibung', widget: text }
+          - { name: title, label: 'Überschrift (H1)', widget: string }
+          - { name: breadcrumb, label: 'Breadcrumb', widget: string }
+          - { name: body, label: Text, widget: markdown }
+          - { name: specsQuote, label: 'Zitat vor Kennzahlen', widget: text }
+          - { name: specs, label: 'Kennzahlen (Liste)', widget: markdown }
+          - { name: packagingTitle, label: 'Verpackung Überschrift', widget: text }
+          - { name: packaging, label: 'Verpackung (Liste)', widget: markdown }
+          - { name: bottomQuote, label: 'Zitat unten', widget: text }
+
+      - name: certificates
+        label: Zertifikate
+        file: content/pages/certificates.json
+        fields:
+          - { name: seoTitle, label: 'SEO Titel', widget: string }
+          - { name: seoDescription, label: 'SEO Beschreibung', widget: text }
+          - { name: title, label: 'Überschrift (H1)', widget: string }
+          - { name: quote, label: Zitat, widget: text }
+          - { name: openLabel, label: 'Link-Text "öffnen"', widget: string }
+          - name: certificates
+            label: Zertifikate
+            widget: list
+            summary: '{{fields.name}}'
+            fields:
+              - { name: name, label: Name, widget: string }
+              - { name: description, label: Beschreibung, widget: text }
+              - { name: image, label: Vorschaubild, widget: image }
+              - { name: imageWidth, label: 'Bildbreite (px)', widget: number, value_type: int, default: 145 }
+              - { name: file, label: 'PDF-Datei', widget: file }
+
+      - name: downloads
+        label: Downloads
+        file: content/pages/downloads.json
+        fields:
+          - { name: seoTitle, label: 'SEO Titel', widget: string }
+          - { name: seoDescription, label: 'SEO Beschreibung', widget: text }
+          - { name: title, label: 'Überschrift (H1)', widget: string }
+          - name: files
+            label: Dateien
+            widget: list
+            summary: '{{fields.label}}'
+            fields:
+              - { name: label, label: 'Link-Text', widget: string }
+              - { name: file, label: 'Datei oder Link', widget: file, hint: 'PDF hochladen oder einen Link wie /sert/ eingeben' }
+              - { name: download, label: 'Als Download öffnen', widget: boolean, default: true }
+
+      - name: contacts
+        label: Kontakte
+        file: content/pages/contacts.json
+        fields:
+          - { name: seoTitle, label: 'SEO Titel', widget: string }
+          - { name: seoDescription, label: 'SEO Beschreibung', widget: text }
+          - { name: title, label: 'Überschrift (H1)', widget: string }
+          - { name: body, label: Text, widget: markdown }
+
+  # ---------------------------------------------------------------- Settings
+  - name: settings
+    label: Einstellungen
+    files:
+      - name: general
+        label: 'Allgemein, Menü, Footer, Formular'
+        file: content/settings.json
+        fields:
+          - { name: siteName, label: Seitenname, widget: string }
+          - { name: siteUrl, label: 'Domain (URL)', widget: string }
+          - { name: defaultDescription, label: 'Standard SEO Beschreibung', widget: text }
+          - { name: logo, label: 'Logo Header', widget: image }
+          - { name: footerLogo, label: 'Logo Footer', widget: image }
+          - { name: phone, label: 'Telefon (Anzeige)', widget: string }
+          - { name: phoneHref, label: 'Telefon (Link, ohne Leerzeichen)', widget: string }
+          - { name: email, label: E-Mail, widget: string }
+          - { name: address, label: Adresse, widget: text }
+          - { name: copyright, label: 'Copyright (Firma)', widget: string }
+          - { name: privacyUrl, label: 'Privacy Policy URL', widget: string }
+          - { name: yandexMapSrc, label: 'Yandex Karte (Script-URL)', widget: string }
+          - name: languages
+            label: Sprachen
+            widget: list
+            summary: '{{fields.label}}'
+            fields:
+              - { name: label, label: Label, widget: string }
+              - { name: url, label: URL, widget: string }
+              - { name: active, label: Aktiv, widget: boolean, default: false }
+          - name: menu
+            label: Hauptmenü
+            widget: list
+            summary: '{{fields.label}}'
+            fields:
+              - { name: label, label: Label, widget: string }
+              - { name: url, label: URL, widget: string }
+              - name: children
+                label: Untermenü
+                widget: list
+                required: false
+                fields:
+                  - { name: label, label: Label, widget: string }
+                  - { name: url, label: URL, widget: string }
+          - name: footerColumn1
+            label: 'Footer Spalte 1'
+            widget: list
+            summary: '{{fields.label}}'
+            fields: &footerLink
+              - { name: label, label: Label, widget: string }
+              - { name: url, label: URL, widget: string }
+              - { name: big, label: 'Fett / groß', widget: boolean, default: false }
+          - name: footerColumn2
+            label: 'Footer Spalte 2'
+            widget: list
+            summary: '{{fields.label}}'
+            fields: *footerLink
+          - name: form
+            label: Kontaktformular
+            widget: object
+            fields:
+              - { name: title, label: Überschrift, widget: string }
+              - { name: subtitle, label: Untertitel, widget: text }
+              - { name: namePlaceholder, label: 'Feld Name', widget: string }
+              - { name: phonePlaceholder, label: 'Feld Telefon', widget: string }
+              - { name: emailPlaceholder, label: 'Feld E-Mail', widget: string }
+              - { name: commentPlaceholder, label: 'Feld Kommentar', widget: string }
+              - { name: requiredNote, label: 'Hinweis Pflichtfelder', widget: string }
+              - { name: submitLabel, label: 'Button-Text', widget: string }
+              - { name: successMessage, label: 'Erfolgsmeldung', widget: string }

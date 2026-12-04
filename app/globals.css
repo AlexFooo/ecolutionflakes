@@ -1,0 +1,77 @@
+/*
+ * Original site styles live in /public/css (bootstrap.css, styles.css, colors.css) and are linked in app/layout.tsx.
+ * This file only adds what the removed jQuery plugins (Owl Carousel, Font Awesome) used to provide.
+ */
+
+/* ---- Hero slider (replaces owl.carousel.min.css) ---- */
+.owl-carousel.owl-main {
+  position: relative;
+  display: block;
+  width: 100%;
+}
+.owl-main .owl-stage-outer {
+  position: relative;
+  overflow: hidden;
+  height: 100%;
+}
+.owl-main .owl-stage {
+  display: flex;
+  height: 100%;
+  transition: transform 0.6s ease;
+}
+.owl-main .owl-item {
+  flex: 0 0 100%;
+  min-width: 100%;
+}
+.owl-main .owl-nav button,
+.owl-main .owl-dots button {
+  border: 0;
+  padding: 0;
+}
+.owl-main .owl-dots {
+  z-index: 2;
+}
+
+/* ---- Breadcrumb separator (was a Font Awesome icon) ---- */
+.bx-breadcrumb-item {
+  float: left;
+}
+.bx-breadcrumb .bx-sep {
+  font-style: normal;
+  margin: 0 8px;
+  color: #7fc34b;
+}
+
+/* ---- News content images coming from markdown ---- */
+.inner-detail-news .news-body img {
+  display: block;
+  max-width: 384px;
+  width: 100%;
+  height: auto;
+  margin: 15px auto;
+}
+.inner-detail-news .news-body::after {
+  content: '';
+  display: block;
+  clear: both;
+}
+
+/* ---- Embedded YouTube video on "Über Ecolution" ---- */
+.video-box {
+  position: relative;
+  width: 100%;
+  padding-top: 56.25%;
+}
+.video-box iframe {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* ---- Certificate table cells ---- */
+.cert-table td {
+  vertical-align: middle;
+  padding: 5px 15px 5px 0;
+}

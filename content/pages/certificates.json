@@ -1,0 +1,15 @@
+{
+  "seoTitle": "Zertifikate",
+  "seoDescription": "Zertifikate",
+  "title": "Zertifikate",
+  "quote": "Die Produktion von Kartoffelflocken vollständig entspricht den internationalen Anforderungen, was durch die folgenden Zertifikate bestätigt wird",
+  "openLabel": "(öffnen)",
+  "certificates": [
+    { "name": "FDA-Zertifikat", "description": "ist die Produktzulassung nach Food and Drug Administration (USA)", "image": "/about/sert/+FDA_Certificate 2024.jpg", "imageWidth": 145, "file": "/about/sert/FDA certificate Sula Plus 2025.pdf" },
+    { "name": "HALAL-Zertifikat", "description": "ist die urkundliche freiwillige Bestätigung, dass die Produkte unter Berücksichtigung der islamischen Traditionen speziell hergestellt sind", "image": "/about/sert/+Halal 2024-2025.jpg", "imageWidth": 145, "file": "/about/sert/Halal 2024-2025.pdf" },
+    { "name": "Zertifikat ISO 9001-2015", "description": "ist das bewährte und international anerkannte Audit- und Zertifizierungsschema des Managementsystems für Lebensmittelsicherheit in der Liefernahrungskette auf Basis der ISO-Anforderungen", "image": "/assets/images/ISO 9001-2015 valid till 01.2028 ENG.jpg", "imageWidth": 140, "file": "/about/sert/ISO 9001-2015 valid till 01.2028 ENG.pdf" },
+    { "name": "Zertifikat FSSC 22000", "description": "ist das bewährte und international anerkannte Audit- und Zertifizierungsschema des Managementsystems für Lebensmittelsicherheit in der Liefernahrungskette auf Basis der ISO-Anforderungen", "image": "/about/sert/+FSSC 22000 2022-2025.jpg", "imageWidth": 145, "file": "/about/sert/FSSC 22000 2022-2025.pdf" },
+    { "name": "Koscher-Zertifikat", "description": "ist ein Qualitätszertifikat, das die Entsprechung der Produktion, Zutaten und Herstellungsvorgänge der Anforderungen des jüdischen Speisegesetzes bestätigt. Koscher-Zertifizierung umfasst die Prüfung des Unternehmens und der Rohstoffe für Entsprechung den Anforderungen der jüdischen Gesetzgebung", "image": "/about/sert/+Kosher 2024-2025.jpg", "imageWidth": 205, "file": "/about/sert/1_Kosher Certificate Sula Plus LLC 2024-2025 potato flakes.pdf" },
+    { "name": "Konformitätszertifikat laut der technischen Reglemente der Zollunion (TR TS) 021/2011", "description": "ist die Urkunde zur Bestätigung der Entsprechung von Produktion den Anforderungen der innerhalb des Gebiets der Zollunion verbindlichen Richtlinien. Die Anforderungen beziehen sich auf die Vorgänge der Herstellung, Lagerung, Transportierung, des Verkaufs und der Beseitigung", "image": "/assets/images/+Declaration.jpg", "imageWidth": 145, "file": "/about/sert/Declaration.pdf" }
+  ]
+}
