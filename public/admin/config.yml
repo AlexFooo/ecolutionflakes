@@ -22,9 +22,7 @@ collections:
     folder: content/news
     create: true
     slug: '{{slug}}'
-    sortable_fields:
-      fields: [date, title]
-      default: { field: date, direction: descending }
+    sortable_fields: [date, title]
     summary: '{{fields.date}} — {{title}}'
     fields:
       - { name: title, label: Titel, widget: string }
