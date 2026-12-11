@@ -1,0 +1,51 @@
+{
+  "seoTitle": "Certificates",
+  "seoDescription": "Certificates",
+  "title": "Certificates",
+  "quote": "The production of potato flakes fully complies with international requirements, which is confirmed by certificates",
+  "openLabel": "(open)",
+  "certificates": [
+    {
+      "name": "CERTIFICATE OF FDA",
+      "description": "registration is the certificate of registration with the U.S. Federal Food and Drug Administration",
+      "image": "/about/sert/+FDA_Certificate 2024.jpg",
+      "imageWidth": 145,
+      "file": "/about/sert/FDA certificate Sula Plus 2025.pdf"
+    },
+    {
+      "name": "HALAL CERTIFICATE",
+      "description": "is a documental acknowledgement that the products are manufactured by special technology keeping to muslim traditions",
+      "image": "/about/sert/+Halal 2024-2025.jpg",
+      "imageWidth": 145,
+      "file": "/about/sert/Halal 2024-2025.pdf"
+    },
+    {
+      "name": "Certificate ISO 9001-2015",
+      "description": "is an acknowledgement that the quality management system implemented in the organization fully complies with the requirements of international standards",
+      "image": "/assets/images/ISO 9001-2015 valid till 01.2028 ENG.jpg",
+      "imageWidth": 141,
+      "file": "/about/sert/ISO 9001-2015 valid till 01.2028 ENG.pdf"
+    },
+    {
+      "name": "Certificate FSSC 22 000",
+      "description": "is a Food Safety Management Certification Scheme, managed by Foundation FSSC 22000 and governed by an independent Board of Stakeholders which consists of representatives from several sectors in the food industry. FSSC 22000 is used to control food safety risks",
+      "image": "/about/sert/+FSSC 22000 2022-2025.jpg",
+      "imageWidth": 145,
+      "file": "/about/sert/FSSC 22000 2022-2025.pdf"
+    },
+    {
+      "name": "Kosher Certificate",
+      "description": "is the stamp of kosher approval by a rabbinic agency verifiying they have checked the products ingredients, production facility and actual production to ensure all ingredients, derivatives, tools and machinery have no trace of non kosher substances. The kosher certified symbol assures consumers that both the actual product and its production adhere to all kosher law requirements",
+      "image": "/about/sert/+Kosher 2024-2025.jpg",
+      "imageWidth": 205,
+      "file": "/about/sert/+Kosher Certificate Sula Plus LLC 2024-2025 potato flakes.pdf"
+    },
+    {
+      "name": "DECLARATION OF CONFORMITY ТR CU 021/2011",
+      "description": "is a document by which the manufacturer declares that the product conforms to the requirements of the regulation documentation to be obligatory executed within the Eurasian Customs Union. The requirements concern the production process, storage, transportation, sale, utilization",
+      "image": "/assets/images/+Declaration.jpg",
+      "imageWidth": 145,
+      "file": "/about/sert/Declaration.pdf"
+    }
+  ]
+}

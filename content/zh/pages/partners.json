@@ -1,0 +1,88 @@
+{
+  "seoTitle": "我们合作伙伴",
+  "seoDescription": "我们合作伙伴",
+  "title": "我们合作伙伴",
+  "quote": "我公司在世界各地得到广泛推广。我们与不同地区的许多公司合作",
+  "partners": [
+    {
+      "name": "生态农业新加坡私人有限公司 有限公司",
+      "country": "新加坡",
+      "logo": "/assets/images/eco-agri.png"
+    },
+    {
+      "name": "法伊齐佐达食品有限责任公司",
+      "country": "乌兹别克斯坦",
+      "logo": "/assets/images/fayzizoda-foods.png"
+    },
+    {
+      "name": "贝尔卡姆卡迪玛有限公司",
+      "country": "以色列",
+      "logo": "/assets/images/belkam-kadima.png"
+    },
+    {
+      "name": "嘉业进出口有限公司",
+      "country": "中国",
+      "logo": "/assets/images/jiaye.png"
+    },
+    {
+      "name": "西巴尔特",
+      "country": "俄罗斯",
+      "logo": "/assets/images/sibbalt.png"
+    },
+    {
+      "name": "沃兹罗日德尼有限责任公司",
+      "country": "俄罗斯",
+      "logo": "/assets/images/vozrozhdenie.jpeg"
+    },
+    {
+      "name": "简塔有限责任公司",
+      "country": "波兰",
+      "logo": "/assets/images/Jantar.png"
+    },
+    {
+      "name": "勘探者有限责任公司",
+      "country": "意大利",
+      "logo": "/assets/images/Prospector.jpg"
+    },
+    {
+      "name": "“道明控股”有限责任公司",
+      "country": "俄罗斯",
+      "logo": "/assets/images/Тандер.jpg"
+    },
+    {
+      "name": "“马列文美食中心”有限责任公司",
+      "country": "俄罗斯",
+      "logo": "/assets/images/Mareven_logo.png"
+    },
+    {
+      "name": "“有机食品”有限责任公司",
+      "country": "俄罗斯",
+      "logo": "/assets/images/БиоФуд.png"
+    },
+    {
+      "name": "“桑塔·布列莫尔”合资企业",
+      "country": "白俄罗斯",
+      "logo": "/assets/images/logo-santa-bremor.png"
+    },
+    {
+      "name": "“奥涅加”公司集团",
+      "country": "白俄罗斯",
+      "logo": "/assets/images/Онега.png"
+    },
+    {
+      "name": "“阿纳科姆”公司集团",
+      "country": "俄罗斯",
+      "logo": "/assets/images/Анаком.jfif"
+    },
+    {
+      "name": "“白俄产品”有限责任公司",
+      "country": "白俄罗斯",
+      "logo": "/assets/images/Belproduct.jpeg"
+    },
+    {
+      "name": "等其他。。。",
+      "country": "",
+      "logo": "/assets/images/world.png"
+    }
+  ]
+}

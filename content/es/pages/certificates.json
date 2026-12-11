@@ -1,0 +1,51 @@
+{
+  "seoTitle": "Certificados",
+  "seoDescription": "Certificados",
+  "title": "Certificados",
+  "quote": "La producción de copos de patata cumple plenamente los requisitos internacionales, lo que confirman los certificados",
+  "openLabel": "(abrir)",
+  "certificates": [
+    {
+      "name": "Certificado FDA",
+      "description": "es Certificado de registro en la Administración de Alimentos y Medicamentos (EE.UU.)",
+      "image": "/about/sert/+FDA_Certificate 2024.jpg",
+      "imageWidth": 145,
+      "file": "/about/sert/FDA certificate Sula Plus 2025.pdf"
+    },
+    {
+      "name": "Certificado HALAL",
+      "description": "es una confirmación documental voluntaria de que los productos se elaboran según una tecnología especial, de conformidad con las normas de las tradiciones musulmanas",
+      "image": "/about/sert/+Halal 2024-2025.jpg",
+      "imageWidth": 145,
+      "file": "/about/sert/Halal 2024-2025.pdf"
+    },
+    {
+      "name": "Certificado ISO 9001-2015",
+      "description": "es una confirmación de que el sistema de gestión de la calidad implantado en la organización cumple plenamente los requisitos de las normas internacionales.",
+      "image": "/assets/images/ISO 9001-2015 valid till 01.2028 ENG.jpg",
+      "imageWidth": 140,
+      "file": "/about/sert/ISO 9001-2015 valid till 01.2028 ENG.pdf"
+    },
+    {
+      "name": "Certificación FSSC 22000",
+      "description": "es un sistema fiable y reconocido internacionalmente para auditar y certificar los sistemas de gestión de la seguridad alimentaria en la cadena de suministro de alimentos, basado en la serie de normas ISO",
+      "image": "/about/sert/+FSSC 22000 2022-2025.jpg",
+      "imageWidth": 145,
+      "file": "/about/sert/FSSC 22000 2022-2025.pdf"
+    },
+    {
+      "name": "Kosher",
+      "description": "es un certificado de calidad que acredita que los productos, ingredientes y procesos de fabricación se ajustan a la ley dietética judía. Certificación Kosher es la comprobación de que una empresa y sus materias primas cumplen las normas estipuladas en las leyes judías",
+      "image": "/about/sert/+Kosher 2024-2025.jpg",
+      "imageWidth": 205,
+      "file": "/about/sert/1_Kosher Certificate Sula Plus LLC 2024-2025 potato flakes.pdf"
+    },
+    {
+      "name": "Declaración de Conformidad TR TS 021/2011",
+      "description": "es un documento mediante el cual el fabricante certifica que los productos cumplen con los requisitos de los documentos normativos, obligatorios en el territorio de la Unión Aduanera. Los requisitos se refieren al proceso de producción, almacenamiento, transporte, venta y eliminación",
+      "image": "/assets/images/+Declaration.jpg",
+      "imageWidth": 145,
+      "file": "/about/sert/Declaration.pdf"
+    }
+  ]
+}

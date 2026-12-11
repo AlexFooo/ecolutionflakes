@@ -1,18 +1,19 @@
 import Link from 'next/link';
 import type { Settings } from '@/lib/content';
 import { asset } from '@/lib/content-client';
+import { localize, type Locale } from '@/lib/i18n';
 
-function FooterLink({ label, url }: { label: string; url: string }) {
+function FooterLink({ label, url, lang }: { label: string; url: string; lang: Locale }) {
   return /^https?:/.test(url) ? (
     <a href={url} target="_blank" rel="noopener noreferrer">
       {label}
     </a>
   ) : (
-    <Link href={url}>{label}</Link>
+    <Link href={localize(lang, url)}>{label}</Link>
   );
 }
 
-export default function Footer({ settings }: { settings: Settings }) {
+export default function Footer({ settings, lang }: { settings: Settings; lang: Locale }) {
   return (
     <footer>
       <div className="container-fluid">
@@ -29,7 +30,7 @@ export default function Footer({ settings }: { settings: Settings }) {
                   <ul>
                     {col.map((l) => (
                       <li key={l.label} className={l.big ? 'big' : undefined}>
-                        <FooterLink {...l} />
+                        <FooterLink {...l} lang={lang} />
                       </li>
                     ))}
                   </ul>

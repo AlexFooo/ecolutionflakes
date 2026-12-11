@@ -1,0 +1,88 @@
+{
+  "seoTitle": "Partners",
+  "seoDescription": "Partners",
+  "title": "Partners",
+  "quote": "Our company has a wide representation all over the world. We work with many companies in various regions.",
+  "partners": [
+    {
+      "name": "ECO AGRI SINGAPORE PTE. LTD.",
+      "country": "Singapore",
+      "logo": "/assets/images/eco-agri.png"
+    },
+    {
+      "name": "FAYZIZODA FOODS LLC",
+      "country": "Uzbekistan",
+      "logo": "/assets/images/fayzizoda-foods.png"
+    },
+    {
+      "name": "BELKAM KADIMA LTD.",
+      "country": "Israel",
+      "logo": "/assets/images/belkam-kadima.png"
+    },
+    {
+      "name": "Jiaye Import&Export Co., Ltd.",
+      "country": "China",
+      "logo": "/assets/images/jiaye.png"
+    },
+    {
+      "name": "Sibbalt LLC",
+      "country": "Russia",
+      "logo": "/assets/images/sibbalt.png"
+    },
+    {
+      "name": "Vozrozhdenie LLC",
+      "country": "Russia",
+      "logo": "/assets/images/vozrozhdenie.jpeg"
+    },
+    {
+      "name": "Jantar Sp. z.o.o.",
+      "country": "Poland",
+      "logo": "/assets/images/Jantar.png"
+    },
+    {
+      "name": "Prospector Srl",
+      "country": "Italy",
+      "logo": "/assets/images/Prospector.jpg"
+    },
+    {
+      "name": "TD-holding LLC",
+      "country": "Russia",
+      "logo": "/assets/images/Тандер.jpg"
+    },
+    {
+      "name": "Mareven Food Central LLC",
+      "country": "Russia",
+      "logo": "/assets/images/Mareven_logo.png"
+    },
+    {
+      "name": "Biofood LLC",
+      "country": "Russia",
+      "logo": "/assets/images/БиоФуд.png"
+    },
+    {
+      "name": "JV Santa Bremor LLC",
+      "country": "Belarus",
+      "logo": "/assets/images/logo-santa-bremor.png"
+    },
+    {
+      "name": "Group of companies \"Onega\"",
+      "country": "Belarus",
+      "logo": "/assets/images/Онега.png"
+    },
+    {
+      "name": "Group of companies \"Anakom\"",
+      "country": "Russia",
+      "logo": "/assets/images/Анаком.jfif"
+    },
+    {
+      "name": "Belproduct LLC",
+      "country": "Belarus",
+      "logo": "/assets/images/Belproduct.jpeg"
+    },
+    {
+      "name": "and others...",
+      "country": "",
+      "logo": "/assets/images/world.png"
+    }
+  ]
+}

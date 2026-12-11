@@ -10,7 +10,7 @@ const ERR = '2px solid red';
  * Request form. Submits to Netlify Forms (form "contact", registered via public/__forms.html).
  * Same fields and validation as the original Bitrix form (name + phone required).
  */
-export default function ContactForm({ form }: { form: Settings['form'] }) {
+export default function ContactForm({ form, lang }: { form: Settings['form']; lang: string }) {
   const [values, setValues] = useState({ name: '', phone: '', email: '', comment: '' });
   const [touched, setTouched] = useState(false);
   const [sent, setSent] = useState(false);
@@ -30,7 +30,7 @@ export default function ContactForm({ form }: { form: Settings['form'] }) {
       const res = await fetch('/__forms.html', {
         method: 'POST',
         headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-        body: new URLSearchParams({ 'form-name': 'contact', ...values }).toString(),
+        body: new URLSearchParams({ 'form-name': 'contact', language: lang, ...values }).toString(),
       });
       if (!res.ok) throw new Error(String(res.status));
       setSent(true);
@@ -71,7 +71,7 @@ export default function ContactForm({ form }: { form: Settings['form'] }) {
           </div>
           <div className="ok-tab col-12">
             {sent && <div className="thk wrapper">{form.successMessage}</div>}
-            {error && <div className="thk wrapper">Fehler beim Senden. Bitte versuchen Sie es später erneut.</div>}
+            {error && <div className="thk wrapper">Error. Please try again later.</div>}
           </div>
         </div>
       </form>

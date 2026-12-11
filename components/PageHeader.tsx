@@ -1,9 +1,10 @@
 import Link from 'next/link';
+import { localize, type Locale } from '@/lib/i18n';
 
-type Crumb = { label: string; url?: string };
+export type Crumb = { label: string; url?: string };
 
 /** H1 + breadcrumbs block used by all inner pages (markup matches the original Bitrix template). */
-export default function PageHeader({ title, crumbs }: { title: string; crumbs: Crumb[] }) {
+export default function PageHeader({ title, crumbs, lang }: { title: string; crumbs: Crumb[]; lang: Locale }) {
   return (
     <div className="container inner-box">
       <h1>{title}</h1>
@@ -18,7 +19,7 @@ export default function PageHeader({ title, crumbs }: { title: string; crumbs: C
           >
             {i > 0 && <i className="bx-sep">›</i>}
             {c.url ? (
-              <Link href={c.url} title={c.label} itemProp="item">
+              <Link href={localize(lang, c.url)} title={c.label} itemProp="item">
                 <span itemProp="name">{c.label}</span>
               </Link>
             ) : (

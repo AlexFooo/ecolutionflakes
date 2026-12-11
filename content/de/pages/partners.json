@@ -1,0 +1,88 @@
+{
+  "seoTitle": "Unsere Partner",
+  "seoDescription": "",
+  "title": "Unsere Partner",
+  "quote": "Unsere Firma ist weltweit allgemein verbreitet. Wir kooperieren mit vielfältigen Firmen in verschiedenen Regionen.",
+  "partners": [
+    {
+      "name": "ECO AGRI SINGAPORE PTE. GmbH",
+      "country": "Singapur",
+      "logo": "/assets/images/eco-agri.png"
+    },
+    {
+      "name": "FAYZIZODA FOODS CmbH",
+      "country": "Usbekistan",
+      "logo": "/assets/images/fayzizoda-foods.png"
+    },
+    {
+      "name": "BELKAM KADIMA GmbH",
+      "country": "Israel",
+      "logo": "/assets/images/belkam-kadima.png"
+    },
+    {
+      "name": "Jiaye Import&Export Co., CmbH",
+      "country": "China",
+      "logo": "/assets/images/jiaye.png"
+    },
+    {
+      "name": "Sibbalt GmbH",
+      "country": "Russland",
+      "logo": "/assets/images/sibbalt.png"
+    },
+    {
+      "name": "Vozrozhdenie GmbH",
+      "country": "Russland",
+      "logo": "/assets/images/vozrozhdenie.jpeg"
+    },
+    {
+      "name": "Jantar GmbH",
+      "country": "Polen",
+      "logo": "/assets/images/Jantar.png"
+    },
+    {
+      "name": "Prospector GmbH",
+      "country": "Italien",
+      "logo": "/assets/images/Prospector.jpg"
+    },
+    {
+      "name": "TD-holding GmbH",
+      "country": "Russland",
+      "logo": "/assets/images/Тандер.jpg"
+    },
+    {
+      "name": "Mareven Food Central GmbH",
+      "country": "Russland",
+      "logo": "/assets/images/Mareven_logo.png"
+    },
+    {
+      "name": "Biofood GmbH",
+      "country": "Russland",
+      "logo": "/assets/images/БиоФуд.png"
+    },
+    {
+      "name": "Santa Bremor, gemeinsames Unternehmen",
+      "country": "Belarus",
+      "logo": "/assets/images/logo-santa-bremor.png"
+    },
+    {
+      "name": "ONEGA, Firmengruppe",
+      "country": "Belarus",
+      "logo": "/assets/images/Онега.png"
+    },
+    {
+      "name": "Anakom, Firmengruppe",
+      "country": "Russland",
+      "logo": "/assets/images/Анаком.jfif"
+    },
+    {
+      "name": "Belprodukt GmbH",
+      "country": "Belarus",
+      "logo": "/assets/images/Belproduct.jpeg"
+    },
+    {
+      "name": "und andere...",
+      "country": "",
+      "logo": "/assets/images/world.png"
+    }
+  ]
+}

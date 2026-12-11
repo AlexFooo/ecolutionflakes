@@ -1,0 +1,17 @@
+{
+  "seoTitle": "Downloads",
+  "seoDescription": "Downloads",
+  "title": "Downloads",
+  "files": [
+    {
+      "label": "Download our presentation (ENG)",
+      "file": "/assets/files/13_Presa ECOLUTION_english+.pdf",
+      "download": true
+    },
+    {
+      "label": "Download certificates for production and products",
+      "file": "/sert/",
+      "download": false
+    }
+  ]
+}

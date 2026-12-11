@@ -1,0 +1,88 @@
+{
+  "seoTitle": "Nuestros socios",
+  "seoDescription": "",
+  "title": "Nuestros socios",
+  "quote": "Nuestra empresa tiene una amplia distribución en todo el mundo. Trabajamos con muchas empresas de distintas regiones.",
+  "partners": [
+    {
+      "name": "ECO AGRI SINGAPORE PTE. SRL",
+      "country": "Singapur",
+      "logo": "/assets/images/eco-agri.png"
+    },
+    {
+      "name": "FAYZIZODA FOODS SRL",
+      "country": "Uzbekistán",
+      "logo": "/assets/images/fayzizoda-foods.png"
+    },
+    {
+      "name": "BELKAM KADIMA SRL",
+      "country": "Israel",
+      "logo": "/assets/images/belkam-kadima.png"
+    },
+    {
+      "name": "Jiaye Import&Export Co., SRL",
+      "country": "Porcelana",
+      "logo": "/assets/images/jiaye.png"
+    },
+    {
+      "name": "Sibbalt SRL",
+      "country": "Rusia",
+      "logo": "/assets/images/sibbalt.png"
+    },
+    {
+      "name": "Vozrozhdenie SRL",
+      "country": "Rusia",
+      "logo": "/assets/images/vozrozhdenie.jpeg"
+    },
+    {
+      "name": "Jantar SRL",
+      "country": "Polonia",
+      "logo": "/assets/images/Jantar.png"
+    },
+    {
+      "name": "Prospector SRL",
+      "country": "Italia",
+      "logo": "/assets/images/Prospector.jpg"
+    },
+    {
+      "name": "TD-holding SRL",
+      "country": "Rusia",
+      "logo": "/assets/images/Тандер.jpg"
+    },
+    {
+      "name": "Mareven Food Central SRL",
+      "country": "Rusia",
+      "logo": "/assets/images/Mareven_logo.png"
+    },
+    {
+      "name": "Biofood SRL",
+      "country": "Rusia",
+      "logo": "/assets/images/БиоФуд.png"
+    },
+    {
+      "name": "EM Santa Bremor",
+      "country": "Belarús",
+      "logo": "/assets/images/logo-santa-bremor.png"
+    },
+    {
+      "name": "Grupo de empresas \"ONEGA\"",
+      "country": "Belarús",
+      "logo": "/assets/images/Онега.png"
+    },
+    {
+      "name": "Grupo de empresas \"Anakom\"",
+      "country": "Rusia",
+      "logo": "/assets/images/Анаком.jfif"
+    },
+    {
+      "name": "Belproduct SRL",
+      "country": "Belarús",
+      "logo": "/assets/images/Belproduct.jpeg"
+    },
+    {
+      "name": "y otras...",
+      "country": "",
+      "logo": "/assets/images/world.png"
+    }
+  ]
+}

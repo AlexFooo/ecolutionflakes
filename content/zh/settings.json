@@ -1,0 +1,117 @@
+{
+  "siteName": "Ecolution马铃薯雪花粉",
+  "defaultDescription": "Factory for the production of potato flakes ✅ Enterprise for industrial processing of potatoes 🥔 Sale in bulk ⭐ Reasonable prices ⚡ Enterprise of the company of the manufacturer \"Sula Plus\"",
+  "logo": "/assets/images/logo+cn.jpg",
+  "footerLogo": "/assets/images/logo.jpg",
+  "phone": "+375 29 872-78-26",
+  "phoneHref": "+375298727826",
+  "email": "sales@ecolutionflakes.com",
+  "address": "222666白俄罗斯共和国明斯克州斯托尔布齐市扎德沃里延斯卡亚街6号 “苏拉·普柳斯”有限责任公司，",
+  "copyright": "Sula Plus LLC",
+  "yandexMapSrc": "https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Ad1d481998dcf548a4cbbbd53df25c26a9748afebda4d351cce8975404cec0e0f&width=100%25&height=500&lang=en_US&scroll=true",
+  "menu": [
+    {
+      "label": "关于公司",
+      "url": "/about/o-nas/",
+      "children": [
+        {
+          "label": "关于Ecolution",
+          "url": "/about/o-nas/"
+        },
+        {
+          "label": "我们合作伙伴",
+          "url": "/about/partners/"
+        },
+        {
+          "label": "职缺",
+          "url": "/about/vacancy/"
+        }
+      ]
+    },
+    {
+      "label": "产品",
+      "url": "/catalog/",
+      "children": []
+    },
+    {
+      "label": "证书",
+      "url": "/sert/",
+      "children": []
+    },
+    {
+      "label": "新闻",
+      "url": "/news/",
+      "children": []
+    },
+    {
+      "label": "联系方式",
+      "url": "/contacts/",
+      "children": []
+    }
+  ],
+  "footerColumn1": [
+    {
+      "label": "关于公司",
+      "url": "/about/o-nas/",
+      "big": true
+    },
+    {
+      "label": "合作伙伴",
+      "url": "/about/partners/",
+      "big": false
+    },
+    {
+      "label": "证书",
+      "url": "/sert/",
+      "big": false
+    },
+    {
+      "label": "职缺",
+      "url": "/about/vacancy/",
+      "big": false
+    },
+    {
+      "label": "Privacy Policy",
+      "url": "/en/politics/",
+      "big": false
+    }
+  ],
+  "footerColumn2": [
+    {
+      "label": "产品",
+      "url": "/catalog/",
+      "big": true
+    },
+    {
+      "label": "新闻",
+      "url": "/news/",
+      "big": true
+    },
+    {
+      "label": "下载",
+      "url": "/files/",
+      "big": true
+    },
+    {
+      "label": "联系方式",
+      "url": "/contacts/",
+      "big": true
+    }
+  ],
+  "form": {
+    "title": "办理订购手续",
+    "subtitle": "请留下您的联系方式，我们的经理将与您联系并回答您的所有问题！",
+    "namePlaceholder": "名字: *",
+    "phonePlaceholder": "电话号码: *",
+    "emailPlaceholder": "E-mail:",
+    "commentPlaceholder": "评论:",
+    "requiredNote": "* - 必填字段。",
+    "submitLabel": "发",
+    "successMessage": "谢谢您！您的消息已发送"
+  },
+  "ui": {
+    "aboutCrumb": "关于“苏拉·普柳斯”公司",
+    "newsTitle": "新闻",
+    "backToList": "返回列表"
+  }
+}

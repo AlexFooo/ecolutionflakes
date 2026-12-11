@@ -5,10 +5,16 @@
 [build.environment]
   NODE_VERSION = "22"
 
-# Old Bitrix URL that only existed as an untranslated leftover
+# "/about/" and "/politics/" exist only in RU (site root) and EN.
+# Not forced: applies only when the page does not exist (so /en/about/ is served normally).
 [[redirects]]
-  from = "/about/"
-  to = "/about/o-nas/"
+  from = "/:lang/about/"
+  to = "/:lang/about/o-nas/"
+  status = 301
+
+[[redirects]]
+  from = "/:lang/politics/"
+  to = "/en/politics/"
   status = 301
 
 [[headers]]

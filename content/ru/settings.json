@@ -1,0 +1,117 @@
+{
+  "siteName": "Картофельные хлопья Ecolution",
+  "defaultDescription": "Изготовление картофельных хлопьев и сухого пюре ✅ Предприятие по промышленной переработке картофеля 🥔 Продажа оптом ⭐ Приемлемые цены ⚡ Предприятие компании производителя ООО «Сула Плюс» ☎ +375 17 177-39-19",
+  "logo": "/assets/images/logo+ru.jpg",
+  "footerLogo": "/assets/images/logo.jpg",
+  "phone": "+375 1717-7-39-19",
+  "phoneHref": "+375171773919",
+  "email": "sales@ecolutionflakes.com",
+  "address": "222666, Республика Беларусь, Минская область, г.Столбцы, ул. Задворьенская, 6",
+  "copyright": "ООО «Сула Плюс»",
+  "yandexMapSrc": "https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3A92825bfe6a4624c877438f5de136e54a31af74cd0b7cfb773d2db5f79f5b118f&width=100%25&height=500&lang=ru_RU&scroll=true",
+  "menu": [
+    {
+      "label": "О компании",
+      "url": "/about/o-nas/",
+      "children": [
+        {
+          "label": "Об Ecolution",
+          "url": "/about/o-nas/"
+        },
+        {
+          "label": "Наши партнеры",
+          "url": "/about/partners/"
+        },
+        {
+          "label": "Вакансии",
+          "url": "/about/vacancy/"
+        }
+      ]
+    },
+    {
+      "label": "Продукция",
+      "url": "/catalog/",
+      "children": []
+    },
+    {
+      "label": "Сертификаты",
+      "url": "/sert/",
+      "children": []
+    },
+    {
+      "label": "Новости",
+      "url": "/news/",
+      "children": []
+    },
+    {
+      "label": "Контакты",
+      "url": "/contacts/",
+      "children": []
+    }
+  ],
+  "footerColumn1": [
+    {
+      "label": "О компании",
+      "url": "/about/",
+      "big": true
+    },
+    {
+      "label": "Партнеры",
+      "url": "/about/partners/",
+      "big": false
+    },
+    {
+      "label": "Сертификаты",
+      "url": "/about/sert/",
+      "big": false
+    },
+    {
+      "label": "Вакансии",
+      "url": "/about/vacancy/",
+      "big": false
+    },
+    {
+      "label": "Политика конфиденциальности",
+      "url": "/politics/",
+      "big": false
+    }
+  ],
+  "footerColumn2": [
+    {
+      "label": "Продукция",
+      "url": "/catalog/",
+      "big": true
+    },
+    {
+      "label": "Новости",
+      "url": "/news/",
+      "big": true
+    },
+    {
+      "label": "Загрузки",
+      "url": "/files/",
+      "big": true
+    },
+    {
+      "label": "Контакты",
+      "url": "/contacts/",
+      "big": true
+    }
+  ],
+  "form": {
+    "title": "Оформить заявку",
+    "subtitle": "Оставьте свои контактные данные и наши менеджеры свяжутся с Вами и ответят на Все ваши вопросы!",
+    "namePlaceholder": "Имя: *",
+    "phonePlaceholder": "Телефон: *",
+    "emailPlaceholder": "E-mail:",
+    "commentPlaceholder": "Комментарий:",
+    "requiredNote": "* - поля, обязательные для заполнения.",
+    "submitLabel": "Отправить",
+    "successMessage": "Спасибо! Ваше сообщение было отправлено!"
+  },
+  "ui": {
+    "aboutCrumb": "О компании \"Сула Плюс\"",
+    "newsTitle": "Новости",
+    "backToList": "Возврат к списку"
+  }
+}

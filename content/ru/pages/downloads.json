@@ -1,0 +1,22 @@
+{
+  "seoTitle": "Загрузки",
+  "seoDescription": "Загрузки",
+  "title": "Загрузки",
+  "files": [
+    {
+      "label": "Скачать презентацию компании (RUS)",
+      "file": "/assets/files/13_Presa ECOLUTION_rus+.pdf",
+      "download": true
+    },
+    {
+      "label": "Скачать презентацию компании (ENG)",
+      "file": "/assets/files/13_Presa ECOLUTION_english+.pdf",
+      "download": true
+    },
+    {
+      "label": "Скачать сертификаты на производство и продукцию",
+      "file": "/about/sert/",
+      "download": false
+    }
+  ]
+}

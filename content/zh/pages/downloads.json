@@ -1,0 +1,17 @@
+{
+  "seoTitle": "Downloads",
+  "seoDescription": "Downloads",
+  "title": "Downloads",
+  "files": [
+    {
+      "label": "下載我們的簡報 (ENG)",
+      "file": "/assets/files/13_Presa ECOLUTION_english+.pdf",
+      "download": true
+    },
+    {
+      "label": "下載生產和產品證書",
+      "file": "/sert/",
+      "download": false
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "siteName": "Copos de patata Ecolution",
+  "defaultDescription": "Factory for the production of potato flakes ✅ Enterprise for industrial processing of potatoes 🥔 Sale in bulk ⭐ Reasonable prices ⚡ Enterprise of the company of the manufacturer \"Sula Plus\"",
+  "logo": "/assets/images/logo+.jpg",
+  "footerLogo": "/assets/images/logo.jpg",
+  "phone": "+375 29 872-78-26",
+  "phoneHref": "+375298727826",
+  "email": "sales@ecolutionflakes.com",
+  "address": "222666, República de Belarús, Región de Minsk, Stolbtsy, c/ Zadvorenskaya, ed. 6",
+  "copyright": "Sula Plus SRL",
+  "yandexMapSrc": "https://api-maps.yandex.ru/services/constructor/1.0/js/?um=constructor%3Ad1d481998dcf548a4cbbbd53df25c26a9748afebda4d351cce8975404cec0e0f&width=100%25&height=500&lang=en_US&scroll=true",
+  "menu": [
+    {
+      "label": "Sobre Empresa",
+      "url": "/about/o-nas/",
+      "children": [
+        {
+          "label": "Sobre Ecolution",
+          "url": "/about/o-nas/"
+        },
+        {
+          "label": "Nuestros socios",
+          "url": "/about/partners/"
+        },
+        {
+          "label": "Vacantes",
+          "url": "/about/vacancy/"
+        }
+      ]
+    },
+    {
+      "label": "Productos",
+      "url": "/catalog/",
+      "children": []
+    },
+    {
+      "label": "Certificados",
+      "url": "/sert/",
+      "children": []
+    },
+    {
+      "label": "Noticias",
+      "url": "/news/",
+      "children": []
+    },
+    {
+      "label": "Contactos",
+      "url": "/contacts/",
+      "children": []
+    }
+  ],
+  "footerColumn1": [
+    {
+      "label": "Sobre Empresa",
+      "url": "/about/o-nas/",
+      "big": true
+    },
+    {
+      "label": "Socios",
+      "url": "/about/partners/",
+      "big": false
+    },
+    {
+      "label": "Certificados",
+      "url": "/sert/",
+      "big": false
+    },
+    {
+      "label": "Vacantes",
+      "url": "/about/vacancy/",
+      "big": false
+    },
+    {
+      "label": "Privacy Policy",
+      "url": "/en/politics/",
+      "big": false
+    }
+  ],
+  "footerColumn2": [
+    {
+      "label": "Productos",
+      "url": "/catalog/",
+      "big": true
+    },
+    {
+      "label": "Noticias",
+      "url": "/news/",
+      "big": true
+    },
+    {
+      "label": "Descargas",
+      "url": "/files/",
+      "big": true
+    },
+    {
+      "label": "Contactos",
+      "url": "/contacts/",
+      "big": true
+    }
+  ],
+  "form": {
+    "title": "Hacer una solicitud",
+    "subtitle": "Déjenos sus datos y nuestros especialistas se pondrán en contacto con usted para responder a todas sus preguntas.",
+    "namePlaceholder": "Nombre: *",
+    "phonePlaceholder": "Teléfono: *",
+    "emailPlaceholder": "E-mail:",
+    "commentPlaceholder": "Comentarios:",
+    "requiredNote": "* - campos obligatorios.",
+    "submitLabel": "Enviar",
+    "successMessage": "¡Gracias! ¡Tu mensaje fue enviado!"
+  },
+  "ui": {
+    "aboutCrumb": "Sobre Sula Plus",
+    "newsTitle": "Noticias",
+    "backToList": "Volver a la lista"
+  }
+}

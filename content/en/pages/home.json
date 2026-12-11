@@ -1,0 +1,80 @@
+{
+  "seoTitle": "Manufacturer Potato Flakes - \"Ecolution\"",
+  "seoDescription": "Factory for the production of potato flakes ✅ Enterprise for industrial processing of potatoes 🥔 Sale in bulk ⭐ Reasonable prices ⚡ Enterprise of the company of the manufacturer \"Sula Plus\"",
+  "slides": [
+    {
+      "image": "/media/en/css/images/newslide1.jpg"
+    },
+    {
+      "image": "/media/en/css/images/newslide2.jpg"
+    },
+    {
+      "image": "/media/en/css/images/newslide3.jpg"
+    },
+    {
+      "image": "/media/en/css/images/newslide4.jpg"
+    },
+    {
+      "image": "/media/en/css/images/newslide5.jpg"
+    },
+    {
+      "image": "/media/en/css/images/newslide6.jpg"
+    }
+  ],
+  "title": "Potato flakes Ecolution",
+  "introImage": "/css/images/main_vert.jpg",
+  "intro": "Ecolution is a brand for premium quality potato flakes produced by Sula Plus LLC from selected fresh potatoes with excellent taste and customized properties.\n\nSula Plus LLC is a potato flakes manufacturing plant with full-cycle production. Ecolution potato flakes (potato flour, dehydrated mashed potatoes) combine everything that a customer needs. Our team is distinguished by the philosophy and values that have formed the basis of our company. Our employees are professionals and experts who continuously develop their skills and use approaches of the world manufacturers.\n\nWe know that product quality is not everything. Therefore, we make our work convenient for the customer at all stages of cooperation - from the initial stage of communication and till delivery. In the production of dry mashed potatoes in the form of flakes we use potatoes of special varieties. With high-tech equipment and proven technologies, we produce the product with customized texture and excellent taste. The high level of production processes and quality is confirmed by FSSC 22000, FDA, ISO 9001, Halal, Kosher certificates and the declaration of compliance TR CU 021.\n\nWe supply potato flakes in bulk in paper bags and big bags as per request. Having wide experience, we can organize smooth and convenient delivery to any part of the world.\n\nWe are open for trusting communication and long-term cooperation.\n\nSupporting your values, we tend to be a reliable and proven partner.",
+  "quote": "Production processes in our company are adjusted and that allows us to work on the fly meeting deadlines and reacting fast to all the requests of our customers",
+  "stepsImage": "/assets/images/mbtcart.jpg",
+  "steps": [
+    {
+      "text": "1 Own production on potato growth out of quality seed material"
+    },
+    {
+      "text": "2 Input control of raw material"
+    },
+    {
+      "text": "3 Potato processing at hightechnology equipment of the world-wide manufacturer"
+    },
+    {
+      "text": "4 Output control of final product in own laboratory"
+    },
+    {
+      "text": "5 Comprehensive system of long-term storage"
+    },
+    {
+      "text": "6 Well-functioning logistics"
+    }
+  ],
+  "industriesTitle": "Our product perfectly fits any industrial branches",
+  "industries": [
+    {
+      "title": "CHIPS AND SNACKS",
+      "image": "/assets/images/pr_1.jpg",
+      "big": true
+    },
+    {
+      "title": "FASTFOOD PRODUCTS",
+      "image": "/assets/images/pr_2.jpg",
+      "big": true
+    },
+    {
+      "title": "BREAD PRODUCTION",
+      "image": "/assets/images/pr_3.jpg",
+      "big": false
+    },
+    {
+      "title": "CONFECTIONARY PRODUCTION",
+      "image": "/assets/images/pr_4.jpg",
+      "big": false
+    },
+    {
+      "title": "MEAT INDUSTRY",
+      "image": "/assets/images/pr_5.jpg",
+      "big": false
+    }
+  ],
+  "deliveryTitle": "We deliver our product anywhere in the world",
+  "deliveryText": "Convenient location and well-developed logistics provide us with an opportunity to deliver Ecolution flakes to any destination of the world taking into account all the customer’s wishes",
+  "deliveryImage": "/assets/images/main_cart.jpg"
+}

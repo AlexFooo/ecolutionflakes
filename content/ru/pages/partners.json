@@ -1,0 +1,88 @@
+{
+  "seoTitle": "Партнеры Ecolution",
+  "seoDescription": "Информация о наших партнерах",
+  "title": "Наши партнеры",
+  "quote": "Наша компания имеет широкое распространение по всему миру. Мы работаем со многими компаниями в различных регионах.",
+  "partners": [
+    {
+      "name": "ECO AGRI SINGAPORE PTE. LTD.",
+      "country": "Сингапур",
+      "logo": "/assets/images/eco-agri.png"
+    },
+    {
+      "name": "FAYZIZODA FOODS LLC",
+      "country": "Узбекистан",
+      "logo": "/assets/images/fayzizoda-foods.png"
+    },
+    {
+      "name": "BELKAM KADIMA LTD.",
+      "country": "Израиль",
+      "logo": "/assets/images/belkam-kadima.png"
+    },
+    {
+      "name": "Jiaye Import&Export Co., Ltd.",
+      "country": "Китай",
+      "logo": "/assets/images/jiaye.png"
+    },
+    {
+      "name": "ООО \"Сиббалт\"",
+      "country": "Россия",
+      "logo": "/assets/images/sibbalt.png"
+    },
+    {
+      "name": "ООО \"Возрождение\"",
+      "country": "Россия",
+      "logo": "/assets/images/vozrozhdenie.jpeg"
+    },
+    {
+      "name": "Jantar Sp. z.o.o.",
+      "country": "Польша",
+      "logo": "/assets/images/Jantar.png"
+    },
+    {
+      "name": "Prospector Srl",
+      "country": "Италия",
+      "logo": "/assets/images/Prospector.jpg"
+    },
+    {
+      "name": "ООО \"ТД-холдинг\"",
+      "country": "Россия",
+      "logo": "/assets/images/Тандер.jpg"
+    },
+    {
+      "name": "ООО \"Маревен Фуд Сэнтрал\"",
+      "country": "Россия",
+      "logo": "/assets/images/Mareven_logo.png"
+    },
+    {
+      "name": "ООО \"Биофуд\"",
+      "country": "Россия",
+      "logo": "/assets/images/БиоФуд.png"
+    },
+    {
+      "name": "СП \"Санта Бремор\"",
+      "country": "Беларусь",
+      "logo": "/assets/images/logo-santa-bremor.png"
+    },
+    {
+      "name": "ГК \"ОНЕГА\"",
+      "country": "Беларусь",
+      "logo": "/assets/images/Онега.png"
+    },
+    {
+      "name": "ГК \"Анаком\"",
+      "country": "Россия",
+      "logo": "/assets/images/Анаком.jfif"
+    },
+    {
+      "name": "ООО \"Белпродукт\"",
+      "country": "Беларусь",
+      "logo": "/assets/images/Belproduct.jpeg"
+    },
+    {
+      "name": "и другие...",
+      "country": "",
+      "logo": "/assets/images/world.png"
+    }
+  ]
+}

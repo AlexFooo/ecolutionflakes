@@ -1,0 +1,51 @@
+{
+  "seoTitle": "证书",
+  "seoDescription": "证书",
+  "title": "证书",
+  "quote": "马铃薯雪花粉的生产完全符合国际要求，并有以下证书证实",
+  "openLabel": "（打开）",
+  "certificates": [
+    {
+      "name": "FDA证书",
+      "description": "——食品药品监督管理局注册证书（美国）",
+      "image": "/about/sert/+FDA_Certificate 2024.jpg",
+      "imageWidth": 145,
+      "file": "/about/sert/FDA certificate Sula Plus 2025.pdf"
+    },
+    {
+      "name": "HALAL证书",
+      "description": "——自愿确认文件，表明产品是采用特殊工艺制造的，符合穆斯林传统",
+      "image": "/about/sert/+Halal 2024-2025.jpg",
+      "imageWidth": 145,
+      "file": "/about/sert/Halal 2024-2025.pdf"
+    },
+    {
+      "name": "ISO 9001-2015 证书",
+      "description": "——企业实施的质量管理体系完全符合国际标准要求的确认",
+      "image": "/assets/images/ISO 9001-2015 valid till 01.2028 ENG.jpg",
+      "imageWidth": 140,
+      "file": "/about/sert/ISO 9001-2015 valid till 01.2028 ENG.pdf"
+    },
+    {
+      "name": "FSSC 22000 证书",
+      "description": "——是基于ISO标准的食品供应链中食品安全管理体系值得信赖且国际认可的审核和认证方法",
+      "image": "/about/sert/+FSSC 22000 2022-2025.jpg",
+      "imageWidth": 145,
+      "file": "/about/sert/FSSC 22000 2022-2025.pdf"
+    },
+    {
+      "name": "Kosher （可食）",
+      "description": "——确认产品、成分和生产过程符合犹太饮食法。合于犹太饮食戒律的认证是检查企业和原材料是否符合犹太教法律规定的规则（打开）",
+      "image": "/about/sert/+Kosher 2024-2025.jpg",
+      "imageWidth": 205,
+      "file": "/about/sert/1_Kosher Certificate Sula Plus LLC 2024-2025 potato flakes.pdf"
+    },
+    {
+      "name": "021/2011关税联盟技术规范符合声明",
+      "description": "——制造商证明其产品符合海关联盟内强制性规范文件要求的确认。这些要求涉及生产、储存、运输、销售和处置过程",
+      "image": "/assets/images/+Declaration.jpg",
+      "imageWidth": 145,
+      "file": "/about/sert/Declaration.pdf"
+    }
+  ]
+}

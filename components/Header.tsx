@@ -1,15 +1,19 @@
 'use client';
 
 import Link from 'next/link';
+import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import type { Settings } from '@/lib/content';
 import { asset } from '@/lib/content-client';
+import { LOCALES, LOCALE_LABELS, localize, prefix, splitPath, switchPath, type Locale } from '@/lib/i18n';
 
-export default function Header({ settings }: { settings: Settings }) {
+export default function Header({ settings, lang }: { settings: Settings; lang: Locale }) {
   const lineRef = useRef<HTMLDivElement>(null);
   const [fixed, setFixed] = useState(false);
   const [open, setOpen] = useState(false);
   const [navTop, setNavTop] = useState(0);
+  const { path } = splitPath(usePathname() || '/');
+  const L = (url: string) => localize(lang, url);
 
   useEffect(() => {
     const el = lineRef.current;
@@ -34,10 +38,15 @@ export default function Header({ settings }: { settings: Settings }) {
     <div>
       <div className="lang-line">
         <div className="container">
-          {settings.languages.map((l) => (
-            <a key={l.label} href={l.url} className={`lang-item${l.active ? ' active' : ''}`}>
-              {l.label}
-            </a>
+          {LOCALES.map((l) => (
+            <Link
+              key={l}
+              href={switchPath(path, l)}
+              hrefLang={l}
+              className={`lang-item${l === lang ? ' active' : ''}`}
+            >
+              {LOCALE_LABELS[l]}
+            </Link>
           ))}
         </div>
       </div>
@@ -46,7 +55,7 @@ export default function Header({ settings }: { settings: Settings }) {
           <div className="row">
             <div className="col-xl-3 col-lg-2 col-sm-3 col-9 col-xs-12 order-1 order-sm-1 order-md-1 order-lg-1">
               <div className="logo">
-                <Link href="/">
+                <Link href={prefix(lang) + '/'}>
                   <img src={asset(settings.logo)} alt={settings.siteName} style={{ display: 'block' }} />
                 </Link>
               </div>
@@ -63,11 +72,11 @@ export default function Header({ settings }: { settings: Settings }) {
               >
                 {settings.menu.map((item) =>
                   item.children && item.children.length ? (
-                    <div className="parent" key={item.url}>
+                    <div className="parent" key={item.label}>
                       |&nbsp;
                       <Link
                         className="level_1"
-                        href={item.url}
+                        href={L(item.url)}
                         onClick={(e) => {
                           if (window.innerWidth < 576) e.preventDefault();
                         }}
@@ -76,16 +85,16 @@ export default function Header({ settings }: { settings: Settings }) {
                       </Link>
                       <div className="hidden-menu">
                         {item.children.map((c) => (
-                          <Link key={c.url} href={c.url} onClick={() => setOpen(false)}>
+                          <Link key={c.label} href={L(c.url)} onClick={() => setOpen(false)}>
                             {c.label}
                           </Link>
                         ))}
                       </div>
                     </div>
                   ) : (
-                    <div key={item.url}>
+                    <div key={item.label}>
                       |&nbsp;
-                      <Link href={item.url} onClick={() => setOpen(false)}>
+                      <Link href={L(item.url)} onClick={() => setOpen(false)}>
                         {item.label}
                       </Link>
                     </div>
