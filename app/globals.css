@@ -32,6 +32,15 @@
   z-index: 2;
 }
 
+/* ---- "GLOBAL SITE" link on the Russian site (globe icon, as on ecolution.by) ---- */
+.lang-item.lang-global {
+  background: url(/assets/images/globe.png) no-repeat center left;
+  background-size: contain !important;
+}
+span.lang-item {
+  cursor: default;
+}
+
 /* ---- Breadcrumb separator (was a Font Awesome icon) ---- */
 .bx-breadcrumb-item {
   float: left;

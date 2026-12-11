@@ -112,6 +112,7 @@
   "ui": {
     "aboutCrumb": "О компании \"Сула Плюс\"",
     "newsTitle": "Новости",
-    "backToList": "Возврат к списку"
+    "backToList": "Возврат к списку",
+    "globalSite": "GLOBAL SITE"
   }
 }

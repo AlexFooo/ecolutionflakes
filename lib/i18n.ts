@@ -1,46 +1,37 @@
-// Language setup shared by server and client code.
+// Language setup. Each language is built as a separate site for its own domain:
+//   NEXT_PUBLIC_SITE_LOCALE=ru → ecolution.by, en → ecolutionflakes.com, de/es/zh → subdomains (see content/site.json).
+import site from '@/content/site.json';
+
 export const LOCALES = ['ru', 'zh', 'es', 'de', 'en'] as const; // order of the language bar (rendered right-to-left by CSS float)
 export type Locale = (typeof LOCALES)[number];
-export const DEFAULT_LOCALE: Locale = 'ru';
-export const PREFIXED_LOCALES = LOCALES.filter((l) => l !== DEFAULT_LOCALE) as Exclude<Locale, 'ru'>[];
+
+export const isLocale = (v: string | undefined): v is Locale => !!v && (LOCALES as readonly string[]).includes(v);
+
+const envLocale = process.env.NEXT_PUBLIC_SITE_LOCALE;
+/** The language this build is for. */
+export const SITE_LOCALE: Locale = isLocale(envLocale) ? envLocale : 'ru';
 
 export const LOCALE_LABELS: Record<Locale, string> = { ru: 'RU', zh: '中文', es: 'ES', de: 'DE', en: 'EN' };
 export const HTML_LANG: Record<Locale, string> = { ru: 'ru', zh: 'zh-CN', es: 'es', de: 'de', en: 'en' };
+
+/** Domain of every language site, without trailing slash. */
+export const DOMAINS = site.domains as Record<Locale, string>;
+export const domainOf = (lang: Locale) => DOMAINS[lang].replace(/\/$/, '');
+
+/** The Russian site links only to the "global" (English) site; the global sites list every language. */
+export const GLOBAL_LOCALE: Locale = 'en';
 
 /** Pages that exist only in some languages (all others exist in every language). */
 export const PAGE_LOCALES: Record<string, Locale[]> = {
   '/about/': ['ru', 'en'],
   '/politics/': ['ru', 'en'],
 };
+export const hasPage = (lang: Locale, path: string) => (PAGE_LOCALES[path] ?? LOCALES).includes(lang);
 
-export const isLocale = (v: string): v is Locale => (LOCALES as readonly string[]).includes(v);
-
-export const prefix = (lang: Locale) => (lang === DEFAULT_LOCALE ? '' : `/${lang}`);
-
-const FILE_RE = /\.(jpe?g|png|gif|webp|svg|pdf|jfif|docx?|xlsx?|mp4|xml|txt|ico)$/i;
-const LOCALE_PREFIX_RE = new RegExp(`^/(${PREFIXED_LOCALES.join('|')})(/|$)`);
-
-/** Turns a site path from content ("/contacts/") into the path for a language ("/de/contacts/"). */
-export function localize(lang: Locale, url: string): string {
-  if (!url || !url.startsWith('/') || url.startsWith('//')) return url; // external, mailto:, tel:, #
-  if (FILE_RE.test(url.split(/[?#]/)[0])) return url; // files are shared by all languages
-  if (LOCALE_PREFIX_RE.test(url)) return url; // already points to a specific language
-  if (/^\/(admin|media|uploads|assets|css|upload)\//.test(url)) return url;
-  return prefix(lang) + url;
-}
-
-/** Splits "/de/news/x/" into { lang: 'de', path: '/news/x/' }. */
-export function splitPath(pathname: string): { lang: Locale; path: string } {
-  const m = pathname.match(LOCALE_PREFIX_RE);
-  if (m) return { lang: m[1] as Locale, path: pathname.slice(m[1].length + 1) || '/' };
-  return { lang: DEFAULT_LOCALE, path: pathname || '/' };
-}
-
-/** Where the language switcher should send a visitor who is on `path` and picks `target`. */
-export function switchPath(path: string, target: Locale): string {
+/** Full URL of `path` on another language's site (news articles and missing pages fall back sensibly). */
+export function switchUrl(path: string, target: Locale): string {
   let p = path.endsWith('/') ? path : `${path}/`;
   if (/^\/news\/[^/]+\/$/.test(p)) p = '/news/'; // news articles differ per language
-  const only = PAGE_LOCALES[p];
-  if (only && !only.includes(target)) p = p === '/about/' ? '/about/o-nas/' : '/';
-  return prefix(target) + p;
+  if (!hasPage(target, p)) p = p === '/about/' ? '/about/o-nas/' : '/';
+  return domainOf(target) + p;
 }

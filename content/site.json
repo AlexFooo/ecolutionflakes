@@ -1,3 +1,9 @@
 {
-  "siteUrl": "https://venerable-selkie-2e4288.netlify.app"
+  "domains": {
+    "ru": "https://ecolution.by",
+    "en": "https://ecolutionflakes.com",
+    "de": "https://de.ecolutionflakes.com",
+    "es": "https://es.ecolutionflakes.com",
+    "zh": "https://cn.ecolutionflakes.com"
+  }
 }

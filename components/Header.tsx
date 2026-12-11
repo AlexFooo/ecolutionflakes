@@ -5,15 +5,43 @@ import { usePathname } from 'next/navigation';
 import { useEffect, useRef, useState } from 'react';
 import type { Settings } from '@/lib/content';
 import { asset } from '@/lib/content-client';
-import { LOCALES, LOCALE_LABELS, localize, prefix, splitPath, switchPath, type Locale } from '@/lib/i18n';
+import { GLOBAL_LOCALE, LOCALES, LOCALE_LABELS, switchUrl, type Locale } from '@/lib/i18n';
+
+/** Language bar. Russian site: "RU" + "GLOBAL SITE" link (as on ecolution.by). Global sites: every language. */
+function LangBar({ lang, path, globalLabel }: { lang: Locale; path: string; globalLabel: string }) {
+  if (lang === 'ru') {
+    return (
+      <>
+        <span className="lang-item active">{LOCALE_LABELS.ru}</span>
+        <a href={switchUrl(path, GLOBAL_LOCALE)} hrefLang={GLOBAL_LOCALE} className="lang-item lang-global">
+          {globalLabel}
+        </a>
+      </>
+    );
+  }
+  return (
+    <>
+      {LOCALES.map((l) =>
+        l === lang ? (
+          <span key={l} className="lang-item active">
+            {LOCALE_LABELS[l]}
+          </span>
+        ) : (
+          <a key={l} href={switchUrl(path, l)} hrefLang={l} className="lang-item">
+            {LOCALE_LABELS[l]}
+          </a>
+        ),
+      )}
+    </>
+  );
+}
 
 export default function Header({ settings, lang }: { settings: Settings; lang: Locale }) {
   const lineRef = useRef<HTMLDivElement>(null);
   const [fixed, setFixed] = useState(false);
   const [open, setOpen] = useState(false);
   const [navTop, setNavTop] = useState(0);
-  const { path } = splitPath(usePathname() || '/');
-  const L = (url: string) => localize(lang, url);
+  const path = usePathname() || '/';
 
   useEffect(() => {
     const el = lineRef.current;
@@ -38,16 +66,7 @@ export default function Header({ settings, lang }: { settings: Settings; lang: L
     <div>
       <div className="lang-line">
         <div className="container">
-          {LOCALES.map((l) => (
-            <Link
-              key={l}
-              href={switchPath(path, l)}
-              hrefLang={l}
-              className={`lang-item${l === lang ? ' active' : ''}`}
-            >
-              {LOCALE_LABELS[l]}
-            </Link>
-          ))}
+          <LangBar lang={lang} path={path} globalLabel={settings.ui.globalSite || 'GLOBAL SITE'} />
         </div>
       </div>
       <div ref={lineRef} className={`container-fluid fix-line${fixed ? ' fixed' : ''}`}>
@@ -55,7 +74,7 @@ export default function Header({ settings, lang }: { settings: Settings; lang: L
           <div className="row">
             <div className="col-xl-3 col-lg-2 col-sm-3 col-9 col-xs-12 order-1 order-sm-1 order-md-1 order-lg-1">
               <div className="logo">
-                <Link href={prefix(lang) + '/'}>
+                <Link href="/">
                   <img src={asset(settings.logo)} alt={settings.siteName} style={{ display: 'block' }} />
                 </Link>
               </div>
@@ -76,7 +95,7 @@ export default function Header({ settings, lang }: { settings: Settings; lang: L
                       |&nbsp;
                       <Link
                         className="level_1"
-                        href={L(item.url)}
+                        href={item.url}
                         onClick={(e) => {
                           if (window.innerWidth < 576) e.preventDefault();
                         }}
@@ -85,7 +104,7 @@ export default function Header({ settings, lang }: { settings: Settings; lang: L
                       </Link>
                       <div className="hidden-menu">
                         {item.children.map((c) => (
-                          <Link key={c.label} href={L(c.url)} onClick={() => setOpen(false)}>
+                          <Link key={c.label} href={c.url} onClick={() => setOpen(false)}>
                             {c.label}
                           </Link>
                         ))}
@@ -94,7 +113,7 @@ export default function Header({ settings, lang }: { settings: Settings; lang: L
                   ) : (
                     <div key={item.label}>
                       |&nbsp;
-                      <Link href={L(item.url)} onClick={() => setOpen(false)}>
+                      <Link href={item.url} onClick={() => setOpen(false)}>
                         {item.label}
                       </Link>
                     </div>

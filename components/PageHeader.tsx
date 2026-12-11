@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { localize, type Locale } from '@/lib/i18n';
+import type { Locale } from '@/lib/i18n';
 
 export type Crumb = { label: string; url?: string };
 
@@ -19,7 +19,7 @@ export default function PageHeader({ title, crumbs, lang }: { title: string; cru
           >
             {i > 0 && <i className="bx-sep">›</i>}
             {c.url ? (
-              <Link href={localize(lang, c.url)} title={c.label} itemProp="item">
+              <Link href={c.url} title={c.label} itemProp="item">
                 <span itemProp="name">{c.label}</span>
               </Link>
             ) : (

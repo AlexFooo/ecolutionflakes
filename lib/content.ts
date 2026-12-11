@@ -3,7 +3,7 @@ import path from 'node:path';
 import matter from 'gray-matter';
 import { marked } from 'marked';
 import type { Metadata } from 'next';
-import { HTML_LANG, LOCALES, PAGE_LOCALES, localize, prefix, type Locale } from './i18n';
+import { HTML_LANG, LOCALES, PAGE_LOCALES, domainOf, type Locale } from './i18n';
 
 const CONTENT = path.join(process.cwd(), 'content');
 
@@ -35,10 +35,8 @@ export type Settings = {
     submitLabel: string;
     successMessage: string;
   };
-  ui: { aboutCrumb: string; newsTitle: string; backToList: string };
+  ui: { aboutCrumb: string; newsTitle: string; backToList: string; globalSite?: string };
 };
-
-export type Site = { siteUrl: string };
 
 export type NewsItem = {
   slug: string;
@@ -52,10 +50,6 @@ export type NewsItem = {
 
 const readJson = (file: string) => JSON.parse(fs.readFileSync(file, 'utf8'));
 
-export function getSite(): Site {
-  return readJson(path.join(CONTENT, 'site.json'));
-}
-
 export function getSettings(lang: Locale): Settings {
   return readJson(path.join(CONTENT, lang, 'settings.json'));
 }
@@ -66,19 +60,15 @@ export function getPage<T = any>(lang: Locale, name: string): T | null {
   return fs.existsSync(file) ? readJson(file) : null;
 }
 
-/** Markdown → HTML, with site links localized and YouTube iframes made responsive. */
+/** Markdown → HTML, with YouTube iframes made responsive. */
 export function md(lang: Locale, src: string | undefined): string {
   if (!src) return '';
   const html = marked.parse(src, { async: false }) as string;
-  return localizeHtml(lang, html).replace(
+  return html.replace(
     /<iframe([^>]*)><\/iframe>/g,
     (_, attrs: string) =>
       `<div class="video-box"><iframe${attrs.replace(/\s(width|height)="[^"]*"/g, '')}></iframe></div>`,
   );
-}
-
-export function localizeHtml(lang: Locale, html: string): string {
-  return html.replace(/href="(\/[^"]*)"/g, (_, url: string) => `href="${localize(lang, url)}"`);
 }
 
 function toIsoDate(value: unknown): string {
@@ -126,12 +116,12 @@ export function pageMeta(
 ): Metadata {
   const langs = PAGE_LOCALES[pagePath] ?? LOCALES;
   const languages: Record<string, string> = {};
-  if (alternates) for (const l of langs) languages[HTML_LANG[l]] = prefix(l) + pagePath;
-  if (alternates && langs.includes('ru')) languages['x-default'] = pagePath;
+  if (alternates) for (const l of langs) languages[HTML_LANG[l]] = domainOf(l) + pagePath;
+  if (alternates) languages['x-default'] = domainOf('en') + pagePath;
   return {
     title,
     description: description || undefined,
-    alternates: { canonical: prefix(lang) + pagePath, languages: alternates ? languages : undefined },
+    alternates: { canonical: pagePath, languages: alternates ? languages : undefined },
     openGraph: { title, description: description || undefined, locale: HTML_LANG[lang] },
   };
 }

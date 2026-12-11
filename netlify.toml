@@ -1,21 +1,11 @@
+# Test deploy on Netlify: builds one language site (change build:ru to build:en etc. to preview another).
+# Production: each language is built with `npm run build:<lang>` and dist/<lang>/ is uploaded to its own domain.
 [build]
-  command = "npm run build"
-  publish = "out"
+  command = "npm run build:ru"
+  publish = "dist/ru"
 
 [build.environment]
   NODE_VERSION = "22"
-
-# "/about/" and "/politics/" exist only in RU (site root) and EN.
-# Not forced: applies only when the page does not exist (so /en/about/ is served normally).
-[[redirects]]
-  from = "/:lang/about/"
-  to = "/:lang/about/o-nas/"
-  status = 301
-
-[[redirects]]
-  from = "/:lang/politics/"
-  to = "/en/politics/"
-  status = 301
 
 [[headers]]
   for = "/admin/*"

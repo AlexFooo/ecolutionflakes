@@ -172,7 +172,7 @@ async function settings(lang) {
         .map((_, li) => {
           const a = $(li).find('a');
           let url = linkPath(a.attr('href'));
-          if (/politics/.test(url)) url = PRIVACY_PAGES.includes(lang) ? '/politics/' : '/en/politics/';
+          if (/politics/.test(url)) url = PRIVACY_PAGES.includes(lang) ? '/politics/' : 'https://ecolutionflakes.com/politics/';
           return { label: clean(a.text()), url, big: $(li).hasClass('big') };
         })
         .get(),

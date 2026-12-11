@@ -1,12 +1,16 @@
 {
-  "name": "ecolutionflakes-de",
+  "name": "ecolution",
   "version": "1.0.0",
   "private": true,
-  "description": "Ecolution Kartoffelflocken (de.ecolutionflakes.com) — Next.js + Decap CMS",
+  "description": "Ecolution potato flakes — five language sites (ru, en, de, es, zh) from one Next.js + Decap CMS project",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "npx serve out",
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs all",
+    "build:ru": "node scripts/build.mjs ru",
+    "build:en": "node scripts/build.mjs en",
+    "build:de": "node scripts/build.mjs de",
+    "build:es": "node scripts/build.mjs es",
+    "build:zh": "node scripts/build.mjs zh",
     "cms": "npx decap-server"
   },
   "engines": {

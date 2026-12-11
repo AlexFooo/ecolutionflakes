@@ -72,7 +72,7 @@
     },
     {
       "label": "Privacy Policy",
-      "url": "/en/politics/",
+      "url": "https://ecolutionflakes.com/politics/",
       "big": false
     }
   ],
@@ -112,6 +112,7 @@
   "ui": {
     "aboutCrumb": "Sobre Sula Plus",
     "newsTitle": "Noticias",
-    "backToList": "Volver a la lista"
+    "backToList": "Volver a la lista",
+    "globalSite": "GLOBAL SITE"
   }
 }

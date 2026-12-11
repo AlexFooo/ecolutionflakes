@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import type { Settings } from '@/lib/content';
 import { asset } from '@/lib/content-client';
-import { localize, type Locale } from '@/lib/i18n';
+import type { Locale } from '@/lib/i18n';
 
 function FooterLink({ label, url, lang }: { label: string; url: string; lang: Locale }) {
   return /^https?:/.test(url) ? (
@@ -9,7 +9,7 @@ function FooterLink({ label, url, lang }: { label: string; url: string; lang: Lo
       {label}
     </a>
   ) : (
-    <Link href={localize(lang, url)}>{label}</Link>
+    <Link href={url}>{label}</Link>
   );
 }
 

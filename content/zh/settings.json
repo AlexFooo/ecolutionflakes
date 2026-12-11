@@ -72,7 +72,7 @@
     },
     {
       "label": "Privacy Policy",
-      "url": "/en/politics/",
+      "url": "https://ecolutionflakes.com/politics/",
       "big": false
     }
   ],
@@ -112,6 +112,7 @@
   "ui": {
     "aboutCrumb": "关于“苏拉·普柳斯”公司",
     "newsTitle": "新闻",
-    "backToList": "返回列表"
+    "backToList": "返回列表",
+    "globalSite": "GLOBAL SITE"
   }
 }

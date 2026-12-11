@@ -1,9 +1,11 @@
 import type { MetadataRoute } from 'next';
-import { getSite } from '@/lib/content';
+import { SITE_LOCALE, domainOf } from '@/lib/i18n';
 
 export const dynamic = 'force-static';
 
 export default function robots(): MetadataRoute.Robots {
-  const base = getSite().siteUrl.replace(/\/$/, '');
-  return { rules: [{ userAgent: '*', allow: '/', disallow: '/admin/' }], sitemap: `${base}/sitemap.xml` };
+  return {
+    rules: [{ userAgent: '*', allow: '/', disallow: '/admin/' }],
+    sitemap: `${domainOf(SITE_LOCALE)}/sitemap.xml`,
+  };
 }

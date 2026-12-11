@@ -1,4 +1,4 @@
-// Page views shared by the Russian (root) routes and the prefixed /de, /en, /es, /zh routes.
+// Page views. Each build renders one language (lib/i18n.ts SITE_LOCALE) at the root of its own domain.
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import Slider from '@/components/Slider';
@@ -8,12 +8,12 @@ import Html from '@/components/Html';
 import PageHeader, { type Crumb } from '@/components/PageHeader';
 import Certificates from '@/components/Certificates';
 import { asset, formatDate, getAllNews, getNews, getPage, getSettings, md, pageMeta } from '@/lib/content';
-import { PAGE_LOCALES, localize, prefix, type Locale } from '@/lib/i18n';
+import { hasPage, type Locale } from '@/lib/i18n';
 
 type P = { lang: Locale };
 
 function aboutCrumb(lang: Locale): Crumb {
-  const url = PAGE_LOCALES['/about/'].includes(lang) ? '/about/' : '/about/o-nas/';
+  const url = hasPage(lang, '/about/') ? '/about/' : '/about/o-nas/';
   return { label: getSettings(lang).ui.aboutCrumb, url };
 }
 
@@ -253,7 +253,7 @@ export function DownloadsView({ lang }: P) {
               )}
               <div className="col-12">
                 <a
-                  href={f.download ? asset(f.file) : localize(lang, f.file)}
+                  href={f.download ? asset(f.file) : f.file}
                   download={f.download ? '' : undefined}
                   className="dwnld-file"
                 >
@@ -279,7 +279,7 @@ export function newsListMeta(lang: Locale) {
 export function NewsListView({ lang }: P) {
   const news = getAllNews(lang);
   const title = getSettings(lang).ui.newsTitle;
-  const base = `${prefix(lang)}/news/`;
+  const base = '/news/';
   return (
     <>
       <PageHeader lang={lang} title={title} crumbs={[{ label: title }]} />
@@ -340,7 +340,7 @@ export function NewsDetailView({ lang, slug }: P & { slug: string }) {
               <br />
             </div>
             <p>
-              <Link href={`${prefix(lang)}/news/`}>{ui.backToList}</Link>
+              <Link href={'/news/'}>{ui.backToList}</Link>
             </p>
           </div>
         </div>

@@ -112,6 +112,7 @@
   "ui": {
     "aboutCrumb": "About company",
     "newsTitle": "News",
-    "backToList": "Back to list"
+    "backToList": "Back to list",
+    "globalSite": "GLOBAL SITE"
   }
 }
